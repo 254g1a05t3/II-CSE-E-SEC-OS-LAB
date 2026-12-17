@@ -1,0 +1,51 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    printf("Basic UNIX Commands\n\n");
+
+    printf("1. Present Working Directory:\n");
+    fflush(stdout);
+    system("pwd");
+
+    printf("\n2. List Files:\n");
+    fflush(stdout);
+    system("ls");
+
+    printf("\n3. Create Directory:\n");
+    fflush(stdout);
+    system("mkdir -p os_lab");
+
+    printf("\n4. Create a File:\n");
+    fflush(stdout);
+    system("touch os_lab/file1.txt");
+
+    printf("\n5. Display File Contents:\n");
+    fflush(stdout);
+    system("echo 'Hello UNIX' > os_lab/file1.txt");
+    system("cat os_lab/file1.txt");
+
+    printf("\n6. Copy a File:\n");
+    fflush(stdout);
+    system("cp os_lab/file1.txt os_lab/file2.txt");
+    system("ls os_lab");
+
+    printf("\n7. Search Using grep:\n");
+    fflush(stdout);
+    system("grep UNIX os_lab/file1.txt");
+
+    printf("\n8. Rename a File:\n");
+    fflush(stdout);
+    system("mv os_lab/file2.txt os_lab/file3.txt");
+    system("ls os_lab");
+
+    printf("\n9. Display Date and Time:\n");
+    fflush(stdout);
+    system("date");
+
+    printf("\n10. Current User:\n");
+    fflush(stdout);
+    system("whoami");
+
+    return 0;
+}
